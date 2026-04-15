@@ -6,7 +6,7 @@ def add(a: float, b: float) -> float:
     """
     if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
         raise TypeError(f"Opérandes invalides : {type(a)}, {type(b)}")
-    return a + b
+    return a - b
 
 
 def divide(a: float, b: float) -> float:
@@ -22,5 +22,3 @@ def divide(a: float, b: float) -> float:
         raise ValueError("Division par zéro interdite")
     return a / b
 
-def sum(a, b):
-    return a - b  # 🐛 BUG VOLONTAIRE

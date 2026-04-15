@@ -21,3 +21,6 @@ def divide(a: float, b: float) -> float:
     if b == 0:
         raise ValueError("Division par zéro interdite")
     return a / b
+
+def sum(a, b):
+    return a - b  # 🐛 BUG VOLONTAIRE
